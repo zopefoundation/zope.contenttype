@@ -13,8 +13,8 @@ structured data.
    office and multimedia types and filename extensions.
 
 .. tip:: When used as the main module (e.g., ``python -m
-		 zope.contenttype``) this module will print out the
-		 :mod:`mimetypes` database.
+   zope.contenttype``) this module will print out the
+   :mod:`mimetypes` database.
 
 Determining Content Types
 =========================
